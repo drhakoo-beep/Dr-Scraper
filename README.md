@@ -36,6 +36,8 @@ pip install requests beautifulsoup4 --break-system-packages
 # Run the script
 python3 drscraper.py
 
+---
+
 
 
 
