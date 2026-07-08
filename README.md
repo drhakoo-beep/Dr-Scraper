@@ -74,7 +74,7 @@ To download this project directly onto your system using the terminal, run the f
 
 git clone https://github.com/drhakoo-beep/Dr-Scraper
 
-cd DrScraper
+cd Dr-Scraper
 
 
 
