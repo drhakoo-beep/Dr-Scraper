@@ -1,2 +1,80 @@
 # Dr-Scraper
 Professional IP address scraper.
+
+
+# Target-Oriented Stealth Proxy Checker & Scraper (`drscraper.py`)
+
+A concurrent, stealthy proxy scraper and verification tool written in Python. It scrapes raw HTTP/HTTPS proxies from multiple cybersecurity sources and validates them directly against a user-defined target domain using browser human-simulation techniques.
+
+---
+
+## 🚀 Key Features
+
+* **Direct Page Testing:** Hits the target's homepage directly instead of standard endpoints to ensure the proxy actually works for live web scraping.
+* **Smart Anti-Bot Detection:** Filters out fake `200 OK` responses by scanning HTML content for blockages, captchas, Cloudflare turnstiles, and drops non-working logs on `402`, `403`, or `429` status codes.
+* **Human Browser Simulation:** Rotates random modern User-Agents, simulates realistic connection headers (`Sec-Fetch`, `Accept-Language`, etc.), and adds randomized human-like delays.
+* **Duplicate Prevention:** Reads your existing output file before scraping to prevent processing and saving duplicate IPs.
+* **Multi-Threaded Performance:** Powered by Python's `ThreadPoolExecutor` for concurrent scanning.
+
+---
+
+
+
+🐉 Kali Linux Setup
+​Open your Kali Linux terminal and execute these commands:
+
+
+# Update repository lists
+sudo apt update
+
+# Ensure Python3 PIP and Git are installed
+sudo apt install git python3-pip -y
+
+# Install dependencies using system package bypass
+pip install requests beautifulsoup4 --break-system-packages
+
+# Run the script
+python3 drscraper.py
+
+
+
+
+
+ 📱 Termux (Android) Setup
+
+Open your Termux terminal and execute the following commands in order:
+
+
+# Update system packages
+pkg update && pkg upgrade -y
+
+# Install Python and Git
+pkg install python git -y
+
+# Install required Python dependencies
+pip install requests beautifulsoup4
+
+# Run the script
+python drscraper.py
+
+
+
+🛠️ How to Use
+​Launch the script using python drscraper.py or python3 drscraper.py.
+​Target Platform: Enter your target domain when prompted (e.g., example.com). Do not worry about adding https:// or www., the tool formats it automatically.
+​Output File: Specify the output text file name (Press Enter to default to proxy.txt).
+​Processing: The tool will clean duplicates, scrape fresh candidates, and test them concurrently. Live proxies will log as [ SUCCESS ] and automatically append to your text file.
+
+
+# 📥 How to Download (Repository Cloning)
+
+To download this project directly onto your system using the terminal, run the following command:
+
+git clone https://github.com/drhakoo-beep/DrScraper.git
+
+cd DrScraper
+
+
+
+​⚖️ License & Disclaimer
+​This project is licensed under the MIT License. This tool is designed purely for educational purposes, ethical web scraping, and authorized network optimization. The developer is not responsible for any misuse.
