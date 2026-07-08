@@ -70,7 +70,7 @@ python drscraper.py
 
 To download this project directly onto your system using the terminal, run the following command:
 
-git clone https://github.com/drhakoo-beep/DrScraper.git
+git clone https://github.com/drhakoo-beep/Dr-Scraper
 
 cd DrScraper
 
