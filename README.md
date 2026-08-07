@@ -79,4 +79,4 @@ cd Dr-Scraper
 
 
 ​⚖️ License & Disclaimer
-​This project is licensed under the MIT License. This tool is designed purely for educational purposes, ethical web scraping, and authorized network optimization. The developer is not responsible for any misuse.
+​This project is licensed under the MIT License. This tool is designed purely for educational purposes, ethical web scraping, and authorized network optimization. The developer is not responsible for any misuse
