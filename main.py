@@ -1,4 +1,5 @@
 import sys
+import time
 from pathlib import Path
 import random
 
@@ -149,8 +150,9 @@ async def main() -> None:
 
     if args.log:
       async with aiofiles.open("valid-proxies-log.txt", mode="w", errors="replace") as logfile:
+        await logfile.write(f"({time.asctime()}) +> target {args.url}")
         for valid_proxy in valid_proxies:
-          await logfile.write(f"{valid_proxy}\n")                                                                                                                                                                                                                                                          
+          await logfile.write(f"({time.asctime}) {valid_proxy}\n")                                                                                                                                                                                                                                                          
     print(f"\n{CLR_CYAN}=== Validation Summary ==={CLR_RESET}")
     print(f"{CLR_GREEN}[STATS]{CLR_RESET} Total Passed : {len(valid_proxies)} / {len(proxies)}")
     print(f"{CLR_RED}[STATS]{CLR_RESET} Total Failed : {len(proxies) - len(valid_proxies)} / {len(proxies)}")
