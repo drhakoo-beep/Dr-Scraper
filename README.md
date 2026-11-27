@@ -20,48 +20,41 @@ A concurrent, stealthy proxy scraper and verification tool written in Python. It
 
 
 
-🐉 Kali Linux Setup
+# 🐉 Kali Linux Setup
 ​Open your Kali Linux terminal and execute these commands:
 
-
-# Update repository lists
+```bash
 sudo apt update
 
-# Ensure Python3 PIP and Git are installed
 sudo apt install git python3-pip -y
 
-# Install dependencies using system package bypass
 pip install requests beautifulsoup4 --break-system-packages
 
-# Run the script
 python3 drscraper.py
 
+```
 ---
 
 
 
 
-
- 📱 Termux (Android) Setup
-
+# 📱 Termux (Android) Setup
 Open your Termux terminal and execute the following commands in order:
 
-
-# Update system packages
+```bash
 pkg update && pkg upgrade -y
 
-# Install Python and Git
 pkg install python git -y
 
-# Install required Python dependencies
 pip install requests beautifulsoup4
 
-# Run the script
 python drscraper.py
 
+```
+---
 
 
-🛠️ How to Use
+# 🛠️ How to Use
 ​Launch the script using python drscraper.py or python3 drscraper.py.
 ​Target Platform: Enter your target domain when prompted (e.g., example.com). Do not worry about adding https:// or www., the tool formats it automatically.
 ​Output File: Specify the output text file name (Press Enter to default to proxy.txt).
@@ -72,11 +65,10 @@ python drscraper.py
 
 To download this project directly onto your system using the terminal, run the following command:
 
+```bash
 git clone https://github.com/drhakoo-beep/Dr-Scraper
 
 cd Dr-Scraper
-
-
-
+```
 ​⚖️ License & Disclaimer
 ​This project is licensed under the MIT License. This tool is designed purely for educational purposes, ethical web scraping, and authorized network optimization. The developer is not responsible for any misuse.
