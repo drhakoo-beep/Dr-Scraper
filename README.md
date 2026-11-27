@@ -1,6 +1,11 @@
 # Dr-Scraper
 Professional IP address scraper.
 
+
+<p align="center">
+  <img src="IP-Address-and-Proxy-Scraper.jpg.webp" width="600">
+</p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Python-yellow?logo=python&logoColor=black">
 </p>
