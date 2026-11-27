@@ -1,6 +1,7 @@
 # Dr-Scraper
 Professional IP address scraper.
 
+![Python](https://img.shields.io/badge/Python-yellow?logo=python&logoColor=black)
 
 # Target-Oriented Stealth Proxy Checker & Scraper (`drscraper.py`)
 
