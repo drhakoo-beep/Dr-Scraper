@@ -20,7 +20,7 @@ A concurrent, stealthy proxy scraper and verification tool written in Python. It
 
 
 
-# 🐉 Kali Linux Setup
+# 🐉 Linux Setup
 ​Open your Kali Linux terminal and execute these commands:
 
 ```bash
