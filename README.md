@@ -126,3 +126,8 @@ Use this tool responsibly and only test websites you own or have permission to a
 ## License
 
 This project is licensed under the MIT License.
+
+## Support
+
+gokaltinhakan68@gmail.com
+drhako42@gmail.com
