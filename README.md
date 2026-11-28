@@ -5,7 +5,7 @@
 Dr-Scraper collects public HTTP, SOCKS4 and SOCKS5 proxies from multiple sources, validates them against a user-defined target and saves working results automatically.
 
 <p align="center">
-  <img src="Ekran görüntüsü 2026-11-28 143432.png" width="600">
+  <img src="IP-Address-and-Proxy-Scraper.jpg.webp" width="600">
 </p>
 
 ## Features
