@@ -5,7 +5,7 @@
 Dr-Scraper collects public HTTP, SOCKS4 and SOCKS5 proxies from multiple sources, validates them against a user-defined target and saves working results automatically.
 
 <p align="center">
-  <img src="IP-Address-and-Proxy-Scraper.jpg.webp" width="600">
+  <img src="amblem.png" width="600">
 </p>
 
 <p align="center">
@@ -13,6 +13,10 @@ Dr-Scraper collects public HTTP, SOCKS4 and SOCKS5 proxies from multiple sources
   <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square">
   <img src="https://img.shields.io/badge/Platform-Cross--Platform-lightgrey?style=flat-square">
   <img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?style=flat-square&logo=python&logoColor=white">
+</p>
+
+<p align="center">
+  <img src="IP-Address-and-Proxy-Scraper.jpg.webp" width="600">
 </p>
 
 ## Features
