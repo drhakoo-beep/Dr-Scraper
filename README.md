@@ -8,16 +8,12 @@ Dr-Scraper collects public HTTP, SOCKS4 and SOCKS5 proxies from multiple sources
   <img src="IP-Address-and-Proxy-Scraper.jpg.webp" width="600">
 </p>
 
-```html
-<div align="center">
-
-[![Proxy](https://img.shields.io/badge/Proxy-HTTP%20%7C%20SOCKS4%20%7C%20SOCKS5-orange?style=flat-square)](https://img.shields.io/badge/Proxy-HTTP%20%7C%20SOCKS4%20%7C%20SOCKS5-orange?style=flat-square)
-[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](https://img.shields.io/badge/License-MIT-green?style=flat-square)
-[![Platform](https://img.shields.io/badge/Platform-Cross--Platform-lightgrey?style=flat-square)](https://img.shields.io/badge/Platform-Cross--Platform-lightgrey?style=flat-square)
-[![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=flat-square&logo=python&logoColor=white)
-
-</div>
-```
+<p align="center">
+  <img src="https://img.shields.io/badge/Proxy-HTTP%20%7C%20SOCKS4%20%7C%20SOCKS5-orange?style=flat-square">
+  <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square">
+  <img src="https://img.shields.io/badge/Platform-Cross--Platform-lightgrey?style=flat-square">
+  <img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?style=flat-square&logo=python&logoColor=white">
+</p>
 
 ## Features
 
