@@ -5,7 +5,7 @@
 Dr-Scraper collects public HTTP, SOCKS4 and SOCKS5 proxies from multiple sources, validates them against a user-defined target and saves working results automatically.
 
 <p align="center">
-  <img src="amblem1.png" width="600">
+  <img src="amblem1.png" width="400">
 </p>
 
 <p align="center">
@@ -15,9 +15,6 @@ Dr-Scraper collects public HTTP, SOCKS4 and SOCKS5 proxies from multiple sources
   <img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?style=flat-square&logo=python&logoColor=white">
 </p>
 
-<p align="center">
-  <img src="IP-Address-and-Proxy-Scraper.jpg.webp" width="600">
-</p>
 
 ## Features
 
@@ -33,6 +30,10 @@ Dr-Scraper collects public HTTP, SOCKS4 and SOCKS5 proxies from multiple sources
 - **Instant Saving** — Save each working proxy immediately.
 - **Prune Mode** — Re-test previously saved proxies and remove entries that fail validation.
 - **Timeout Protection** — Limit request duration and response size.
+
+<p align="center">
+  <img src="IP-Address-and-Proxy-Scraper.jpg.webp" width="600">
+</p>
 
 ## Project Structure
 
