@@ -1,87 +1,128 @@
 # Dr-Scraper
-Professional IP address scraper.
 
+**A modular proxy scraper and platform-based proxy validator written in Python.**
+
+Dr-Scraper collects public HTTP, SOCKS4 and SOCKS5 proxies from multiple sources, validates them against a user-defined target and saves working results automatically.
 
 <p align="center">
   <img src="IP-Address-and-Proxy-Scraper.jpg.webp" width="600">
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-yellow?logo=python&logoColor=black">
-</p>
+## Features
 
-# Target-Oriented Stealth Proxy Checker & Scraper (`drscraper.py`)
+- **35 Source URLs** — Collect proxies from multiple public sources.
+- **Multi-Protocol Support** — HTTP, SOCKS4 and SOCKS5.
+- **Concurrent Scraping** — Fetch multiple sources simultaneously.
+- **Smart Retry System** — Retry temporarily unreachable sources.
+- **Advanced Parsing** — Supports raw proxy lists and HTML tables.
+- **Target-Based Validation** — Test proxies against a specific website.
+- **Content Verification** — Compare proxy responses with the original target page.
+- **Challenge Detection** — Identify common CAPTCHA and anti-bot challenge pages.
+- **Duplicate Filtering** — Avoid collecting previously saved entries.
+- **Instant Saving** — Save each working proxy immediately.
+- **Prune Mode** — Re-test previously saved proxies and remove entries that fail validation.
+- **Timeout Protection** — Limit request duration and response size.
 
-A concurrent, stealthy proxy scraper and verification tool written in Python. It scrapes raw HTTP/HTTPS proxies from multiple cybersecurity sources and validates them directly against a user-defined target domain using browser human-simulation techniques.
+## Project Structure
 
----
-
-## 🚀 Key Features
-
-* **Direct Page Testing:** Hits the target's homepage directly instead of standard endpoints to ensure the proxy actually works for live web scraping.
-* **Smart Anti-Bot Detection:** Filters out fake `200 OK` responses by scanning HTML content for blockages, captchas, Cloudflare turnstiles, and drops non-working logs on `402`, `403`, or `429` status codes.
-* **Human Browser Simulation:** Rotates random modern User-Agents, simulates realistic connection headers (`Sec-Fetch`, `Accept-Language`, etc.), and adds randomized human-like delays.
-* **Duplicate Prevention:** Reads your existing output file before scraping to prevent processing and saving duplicate IPs.
-* **Multi-Threaded Performance:** Powered by Python's `ThreadPoolExecutor` for concurrent scanning.
-
----
-
-
-
-# 🐉 Linux Setup
-​Open your Kali Linux terminal and execute these commands:
-
-```bash
-sudo apt update
-
-sudo apt install git python3-pip -y
-
-pip install requests beautifulsoup4 --break-system-packages
-
-python3 drscraper.py
-
+```text
+Dr-Scraper/
+│
+├── config/
+│   ├── __init__.py
+│   ├── settings.py
+│   └── sources.py
+│
+├── core/
+│   ├── __init__.py
+│   ├── scraper.py
+│   ├── parser.py
+│   └── validator.py
+│
+├── utils/
+│   ├── __init__.py
+│   ├── headers.py
+│   ├── file_manager.py
+│   └── url_tools.py
+│
+├── drscraper.py
+├── requirements.txt
+└── README.md
 ```
----
 
+## Installation
 
+**Requirements**
+- Python 3.9+
+- pip
 
-
-# 📱 Termux (Android) Setup
-Open your Termux terminal and execute the following commands in order:
-
-```bash
-pkg update && pkg upgrade -y
-
-pkg install python git -y
-
-pip install requests beautifulsoup4
-
-python drscraper.py
-
-```
----
-
-
-# 🛠️ How to Use
-​Launch the script using python drscraper.py or python3 drscraper.py.
-​Target Platform: Enter your target domain when prompted (e.g., example.com). Do not worry about adding https:// or www., the tool formats it automatically.
-​Output File: Specify the output text file name (Press Enter to default to proxy.txt).
-​Processing: The tool will clean duplicates, scrape fresh candidates, and test them concurrently. Live proxies will log as [ SUCCESS ] and automatically append to your text file.
-
-
-# 📥 How to Download (Repository Cloning)
-
-To download this project directly onto your system using the terminal, run the following command:
+Clone the repository:
 
 ```bash
-git clone https://github.com/drhakoo-beep/Dr-Scraper
-
+git clone https://github.com/drhakoo-beep/Dr-Scraper.git
 cd Dr-Scraper
 ```
-​
-## ⚖️ License & Disclaimer
-​This project is licensed under the MIT License. This tool is designed purely for educational purposes, ethical web scraping, and authorized network optimization. The developer is not responsible for any misuse.
 
-## Support
+Install dependencies:
 
-gokaltinhakan68@gmail.com
+```bash
+pip install -r requirements.txt
+```
+
+## Usage
+
+Start Dr-Scraper:
+
+```bash
+python drscraper.py
+```
+
+Enter the target website and output filename when prompted.
+
+### Revalidate Saved Proxies
+
+Use `--prune` to include previously saved proxies in the validation process:
+
+```bash
+python drscraper.py --prune
+```
+
+Only proxies that pass the validation process are retained when pruning completes.
+
+## Configuration
+
+Adjust scraper settings in:
+
+```text
+config/settings.py
+```
+
+Available settings include:
+
+| Setting | Description |
+|---|---|
+| `WORKERS` | Concurrent proxy validation workers |
+| `SOURCE_WORKERS` | Concurrent source download workers |
+| `SOURCE_TIMEOUT` | Initial source request timeout |
+| `SOURCE_RETRY_TIMEOUT` | Timeout used during retries |
+| `TEST_TIMEOUT` | Individual connection timeout |
+| `TOTAL_TIMEOUT` | Maximum validation duration |
+| `MAX_BODY_BYTES` | Maximum response body size |
+
+Proxy sources can be managed in:
+
+```text
+config/sources.py
+```
+
+## Disclaimer
+
+Dr-Scraper collects publicly available proxy addresses. Public proxies may be unreliable, insecure or operated by unknown parties.
+
+**Never use public proxies for sensitive information, account credentials or private communications.**
+
+Use this tool responsibly and only test websites you own or have permission to access.
+
+## License
+
+This project is licensed under the MIT License.
