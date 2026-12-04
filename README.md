@@ -5,15 +5,15 @@
 Dr-Scraper collects public HTTP, SOCKS4 and SOCKS5 proxies from multiple sources, validates them against a user-defined target, classifies connection results and stores validation history locally.
 
 <p align="center">
-  <img src="amblem.png" width="300" alt="Dr-Scraper logo">
+&#x20; /<img src="amblem.png" width="300" alt="Dr-Scraper Logo">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Proxy-HTTP%20%7C%20SOCKS4%20%7C%20SOCKS5-orange?style=flat-square">
-  <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square">
-  <img src="https://img.shields.io/badge/Platform-Cross--Platform-lightgrey?style=flat-square">
-  <img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Tests-22%20Passed-success?style=flat-square">
+&#x20; \<img src="[https://img.shields.io/badge/Proxy-HTTP%20%7C%20SOCKS4%20%7C%20SOCKS5-orange?style=flat-square](https://img.shields.io/badge/Proxy-HTTP%20%7C%20SOCKS4%20%7C%20SOCKS5-orange?style=flat-square)">
+&#x20; \<img src="[https://img.shields.io/badge/License-MIT-green?style=flat-square](https://img.shields.io/badge/License-MIT-green?style=flat-square)">
+&#x20; \<img src="[https://img.shields.io/badge/Platform-Cross--Platform-lightgrey?style=flat-square](https://img.shields.io/badge/Platform-Cross--Platform-lightgrey?style=flat-square)">
+&#x20; \<img src="[https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square\&logo=python\&logoColor=white)">
+&#x20; \<img src="[https://img.shields.io/badge/Tests-22%20Passed-success?style=flat-square](https://img.shields.io/badge/Tests-22%20Passed-success?style=flat-square)">
 </p>
 
 ## Overview
@@ -45,30 +45,30 @@ Its validation engine distinguishes working proxies, unstable connections, perma
 - **Source Statistics** — Track source yield, duplicates, retries and validation results.
 - **Timeout Protection** — Control request duration and response size.
 
-<p align="center">
-  <img src="temsili.png" width="600" alt="Dr-Scraper terminal preview">
-</p>
+\<p align="center">   \<img src="temsili.png" width="600" alt="Dr-Scraper terminal preview"> \</p>
 
 ## Validation Results
 
 Dr-Scraper uses four validation states:
 
-| Status | Description |
-|---|---|
-| `PASS` | Proxy passed the first validation attempt. |
-| `FLAKY` | Proxy initially failed due to a temporary issue but recovered during the delayed retry. |
-| `FAILED` | Proxy failed a permanent validation check. |
-| `UNAVAILABLE` | Proxy remained unavailable after retry attempts. |
+| Status        | Description                                                                                                                      |
+| ------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| `PASS`        | Proxy passed the first validation attempt.                                                                                       |
+| `FLAKY`       | Proxy initially encountered a temporary issue but recovered during the delayed retry.                                            |
+| `FAILED`      | Proxy failed a permanent validation check.                                                                                       |
+| `UNAVAILABLE` | Proxy could not be validated successfully. When retries are enabled, this means it remained unavailable after one delayed retry. |
 
 Flaky proxies are excluded from the output file by default. Use `--include-flaky` to include them.
 
-An `UNAVAILABLE` result does not necessarily mean that a proxy is permanently dead. Temporary network conditions and target availability can affect validation results.
+During `--prune`, previously saved proxies that receive a FLAKY result are preserved in the saved list.
+
+An `UNAVAILABLE` result does not necessarily mean that a proxy is permanently dead. Temporary network conditions and target availability can affect validation results. When `--no-retry` is used, temporary failures are classified without a second attempt.
 
 ## Installation
 
 ### Requirements
 
-- Python 3.9+
+- Python 3.10+
 - pip
 
 Clone the repository:
@@ -102,15 +102,15 @@ proxy.txt
 
 ### Command-Line Options
 
-| Option | Description |
-|---|---|
-| `--prune` | Re-test saved proxies and remove confirmed failures. |
-| `--include-flaky` | Include proxies recovered after delayed retry in the output. |
-| `--no-retry` | Disable delayed retries for temporary failures. |
-| `--retry-delay SECONDS` | Set the delay before retrying temporary failures. |
-| `--stats` | Display saved proxy history statistics. |
-| `--history-db PATH` | Set a custom SQLite history database path. |
-| `--no-history` | Disable validation history storage. |
+| Option                  | Description                                                  |
+| ----------------------- | ------------------------------------------------------------ |
+| `--prune`               | Re-test saved proxies and remove confirmed failures.         |
+| `--include-flaky`       | Include proxies recovered after delayed retry in the output. |
+| `--no-retry`            | Disable delayed retries for temporary failures.              |
+| `--retry-delay SECONDS` | Set the delay before retrying temporary failures.            |
+| `--stats`               | Display saved proxy history statistics.                      |
+| `--history-db PATH`     | Set a custom SQLite history database path.                   |
+| `--no-history`          | Disable validation history storage.                          |
 
 ### Revalidate Saved Proxies
 
@@ -174,18 +174,18 @@ Adjust scraper settings in:
 config/settings.py
 ```
 
-| Setting | Description |
-|---|---|
-| `WORKERS` | Concurrent proxy validation workers |
-| `SOURCE_WORKERS` | Concurrent source download workers |
-| `SOURCE_TIMEOUT` | Initial source request timeout |
-| `SOURCE_RETRY_TIMEOUT` | Timeout used during source retries |
-| `TEST_TIMEOUT` | Individual proxy request timeout |
-| `TOTAL_TIMEOUT` | Maximum validation response duration |
-| `CALIBRATION_TIMEOUT` | Direct target calibration timeout |
-| `MAX_BODY_BYTES` | Maximum response body size |
-| `RETRY_DELAY` | Delay before retrying temporary proxy failures |
-| `HISTORY_DB` | Local SQLite history database path |
+| Setting                | Description                                    |
+| ---------------------- | ---------------------------------------------- |
+| `WORKERS`              | Concurrent proxy validation workers            |
+| `SOURCE_WORKERS`       | Concurrent source download workers             |
+| `SOURCE_TIMEOUT`       | Initial source request timeout                 |
+| `SOURCE_RETRY_TIMEOUT` | Timeout used during source retries             |
+| `TEST_TIMEOUT`         | Individual proxy request timeout               |
+| `TOTAL_TIMEOUT`        | Maximum validation response duration           |
+| `CALIBRATION_TIMEOUT`  | Direct target calibration timeout              |
+| `MAX_BODY_BYTES`       | Maximum response body size                     |
+| `RETRY_DELAY`          | Delay before retrying temporary proxy failures |
+| `HISTORY_DB`           | Local SQLite history database path             |
 
 Proxy sources can be managed in:
 
@@ -289,13 +289,13 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 
 For questions, feedback or suggestions:
 
-- gokaltinhakan68@gmail.com
-- drhako42@gmail.com
+- [gokaltinhakan68@gmail.com](mailto\:gokaltinhakan68@gmail.com)
+- [drhako42@gmail.com](mailto\:drhako42@gmail.com)
 
 ---
 
 <p align="center">
-  <b>Dr-Scraper</b>
-  <br>
-  <i>Collect. Validate. Track.</i>
+&#x20; \<b>Dr-Scraper\</b>
+&#x20; \<br>
+&#x20; \<i>Collect. Validate. Track.\</i>
 </p>
