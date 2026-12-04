@@ -18,7 +18,7 @@ Dr-Scraper collects public HTTP, SOCKS4 and SOCKS5 proxies from multiple sources
 
 ## Features
 
-- **35 Source URLs** — Collect proxies from multiple public sources.
+- **8 Source URLs** — Collect proxies from multiple public sources.
 - **Multi-Protocol Support** — HTTP, SOCKS4 and SOCKS5.
 - **Concurrent Scraping** — Fetch multiple sources simultaneously.
 - **Smart Retry System** — Retry temporarily unreachable sources.
