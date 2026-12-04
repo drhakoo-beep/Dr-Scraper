@@ -4,9 +4,17 @@
 
 Dr-Scraper collects public HTTP, SOCKS4 and SOCKS5 proxies from multiple sources, validates them against a user-defined target and stores working results locally.
 
-\<p align="center">   \<img src="amblem.png" width="300" alt="Dr-Scraper logo"> \</p>
+<p align="center">
+  <img src="amblem.png" width="300" alt="Dr-Scraper logo">
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Proxy-HTTP%20%7C%20SOCKS4%20%7C%20SOCKS5-orange?style=flat-square](https://img.shields.io/badge/Proxy-HTTP%20%7C%20SOCKS4%20%7C%20SOCKS5-orange?style=flat-square)">   \<img src="[https://img.shields.io/badge/License-MIT-green?style=flat-square](https://img.shields.io/badge/License-MIT-green?style=flat-square)">   \<img src="[https://img.shields.io/badge/Platform-Cross--Platform-lightgrey?style=flat-square](https://img.shields.io/badge/Platform-Cross--Platform-lightgrey?style=flat-square)">   \<img src="[https://img.shields.io/badge/Python-3.9%2B-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=flat-square\&logo=python\&logoColor=white)">   \<img src="[https://img.shields.io/badge/Tests-22%20Passed-success?style=flat-square](https://img.shields.io/badge/Tests-22%20Passed-success?style=flat-square)"> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Proxy-HTTP%20%7C%20SOCKS4%20%7C%20SOCKS5-orange?style=flat-square">
+  <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square">
+  <img src="https://img.shields.io/badge/Platform-Cross--Platform-lightgrey?style=flat-square">
+  <img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Tests-22%20Passed-success?style=flat-square">
+</p>
 
 ## Overview
 
