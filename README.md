@@ -32,7 +32,7 @@ Dr-Scraper collects public HTTP, SOCKS4 and SOCKS5 proxies from multiple sources
 - **Timeout Protection** — Limit request duration and response size.
 
 <p align="center">
-  <img src="IP-Address-and-Proxy-Scraper.jpg.webp" width="600">
+  <img src="temsili.png" width="600">
 </p>
 
 ## Project Structure
